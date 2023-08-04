@@ -18,7 +18,7 @@ Blaze Rod:
 
 Ghast Tear:
 
-![ghast_tear_craft](https://github.com/omerbenda/vanilla-recipes/assets/34948058/ddc5cded-92c4-4058-8d88-356b2bc53d9d)
+![ghast_tear_craft](https://github.com/omerbenda/vanilla-recipes/assets/34948058/04a89058-3743-4908-91ee-921f1d12cbec)
 
 Saddle:
 
